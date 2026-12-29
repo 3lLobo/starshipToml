@@ -7,11 +7,12 @@
     background_darkness = 0.91
     background_type = transparent
     background_image = /home/lumi/Downloads/Raptor4K.png
-    font = RobotoMono Nerd Font Medium 16
+    font = RobotoMono Nerd Font 13
     foreground_color = "#e4edff"
     show_titlebar = False
     scrollbar_position = hidden
     scroll_on_output = True
+    scrollback_lines = 15000
     palette = "#000000:#cd0000:#27ff27:#cdcd00:#2a8fff:#cd00cd:#00cdcd:#faebd7:#404040:#ff0000:#74ff51:#ffff00:#0000ff:#ff00ff:#00ffff:#ffffff"
     use_system_font = False
     title_transmit_fg_color = "#deddda"
